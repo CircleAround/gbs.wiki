@@ -1,1 +1,3 @@
-Welcome to the gbs wiki!
+
+ER図はこちらです。
+https://cacoo.com/diagrams/v7ra1xlfADSpyyac
